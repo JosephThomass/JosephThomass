@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-v2-dark.svg">
-  <img src="assets/hero-v2-light.svg" alt="Joseph Thomas, Java Backend Developer. Migrated IBM IIB / ACE integration flows to Spring Boot microservices for healthcare. Designed and built REST APIs running on on-premise servers and VMs. Launched GoRoamWith, a live travel discovery and social platform. Earned 18 certifications across Anthropic, Google Cloud, Google, Meta and IBM." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-v3-dark.svg">
+  <img src="assets/hero-v3-light.svg" alt="Joseph Thomas, Java Backend Developer. Migrated IBM IIB / ACE integration flows to Java Spring Boot microservices. Designed and built REST APIs running on on-premise servers and VMs. Launched GoRoamWith, a live travel discovery and social platform. Earned 18 certifications across Anthropic, Google Cloud, Google, Meta and IBM." width="100%">
 </picture>
 
 <p>
