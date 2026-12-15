@@ -1,120 +1,131 @@
-<div align="center">
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F2A44,100:ED8B00&height=220&section=header&text=Joseph%20Thomas&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Enterprise%20Integration&descSize=18&descAlignY=60&animation=fadeIn" alt="Joseph Thomas" width="100%"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=ED8B00&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Joseph+Thomas+%F0%9F%91%8B;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+REST+APIs;Turning+legacy+systems+into+modern+services" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=900&color=ED8B00&center=true&vCenter=true&width=620&lines=Designing+reliable+REST+APIs+and+microservices;Modernizing+legacy+integration+platforms;Building+backend+systems+that+scale" alt="Typing intro"/>
+</p>
 
-**Backend engineer building scalable APIs, microservices, and enterprise integrations with Java & Spring Boot.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://goroamwith.com"><img src="https://img.shields.io/badge/GoRoamWith-1F2A44?style=flat-square&logo=googlechrome&logoColor=white" alt="GoRoamWith"/></a>
+  <img src="https://img.shields.io/badge/Location-Kochi%2C%20India-1F2A44?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA043?style=flat-square" alt="Open to opportunities"/>
+</p>
 
-<a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://goroamwith.com"><img src="https://img.shields.io/badge/GoRoamWith-1E88E5?style=for-the-badge&logo=googlemaps&logoColor=white" alt="GoRoamWith"/></a>
-<img src="https://komarev.com/ghpvc/?username=JosephThomass&style=for-the-badge&color=ED8B00&label=Profile+Views" alt="Profile views"/>
+<br/>
 
-</div>
+## About
 
----
+I'm a **Java backend developer with 3+ years of experience** building server-side applications, REST APIs and microservices with **Spring Boot**.
 
-## 👨‍💻 About Me
+My focus is **enterprise integration modernization**: re-engineering legacy **IBM Integration Bus / App Connect Enterprise** message flows into clean, independently deployable Spring Boot services for production healthcare systems. I care about clear API contracts, predictable error handling and code that the next engineer can pick up easily.
 
-I'm a **Java Backend Developer with 3+ years of experience** designing and building server-side systems that are reliable, maintainable, and ready to scale.
+Outside of work, I'm building **[GoRoamWith](https://goroamwith.com)**, a travel discovery and social platform.
 
-My core work is **enterprise integration modernization**. I migrate legacy **IBM IIB / ACE** message flows into clean, independently deployable **Spring Boot microservices** and **REST APIs** for production healthcare systems.
+<br/>
 
-```java
-public class JosephThomas {
-    String role       = "Java Backend Developer";
-    int    experience = 3; // years and counting
-    String[] focus    = { "Spring Boot", "Microservices", "REST APIs", "Enterprise Integration" };
-    String domain     = "Healthcare";
-    String building   = "goroamwith.com";
-    String location   = "Kochi, India";
-    boolean openToOpportunities = true;
-}
-```
-
----
-
-## ⚡ What I Do
-
-- 🔄 **Legacy modernization:** re-engineer IBM IIB / ACE integration flows as Spring Boot microservices
-- 🌐 **API development:** design and build RESTful APIs with clean contracts and solid error handling
-- 🧩 **Microservices:** break monolithic integration logic into focused, maintainable services
-- 🖥️ **Deployment:** ship and run services on on-premise servers and virtual machines
-- 🚀 **Product building:** creating **[GoRoamWith](https://goroamwith.com)**, a travel discovery and social platform
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Backend & Languages**<br/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-**Integration & Architecture**<br/>
-<img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=swagger&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/IBM_IIB_%2F_ACE-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
-
-**Tools & Platforms**<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-
-</div>
-
----
-
-## 🚀 Featured Projects
+## Core Expertise
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 [GoRoamWith](https://goroamwith.com)
-A travel discovery and social platform for finding places and sharing journeys.
-
-`Next.js` `Vercel` `Maps`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [PI-REC](https://github.com/JosephThomass/pi-rec)
-A web scraping and indexing system, built as my final-year B.Tech project and presented as a research paper.
-
-`Python` `Django` `Web Scraping`
-
-</td>
-</tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Backend Engineering</h4>
+      <sub>
+      • Java &amp; Spring Boot services<br/>
+      • RESTful API design<br/>
+      • Microservice architecture<br/>
+      • Data access with SQL
+      </sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Integration &amp; Modernization</h4>
+      <sub>
+      • IBM IIB / ACE flow migration<br/>
+      • Message transformation &amp; routing<br/>
+      • Legacy-to-microservice redesign<br/>
+      • Healthcare system integrations
+      </sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Delivery</h4>
+      <sub>
+      • On-premise server &amp; VM deployment<br/>
+      • Build &amp; dependency management<br/>
+      • API testing &amp; debugging<br/>
+      • Version control workflows
+      </sub>
+    </td>
+  </tr>
 </table>
 
----
+<br/>
 
-## 📊 GitHub Analytics
+## Tech Stack
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JosephThomass&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosephThomass&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,python,django,postgres&theme=dark" alt="Languages and frameworks"/>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=JosephThomass&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</div>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,postman,idea,vscode,nextjs,vercel&theme=dark" alt="Tools and platforms"/>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/IBM%20IIB%20%2F%20ACE-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM IIB / ACE"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-0D1117?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Microservices-0D1117?style=flat-square&logo=docker&logoColor=white" alt="Microservices"/>
+</p>
 
-## 🤝 Let's Connect
+<br/>
 
-I'm open to **Java / backend developer roles** and to collaborating on interesting backend or integration projects.
+## Featured Work
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://goroamwith.com">GoRoamWith</a></h3>
+      <p>A travel discovery and social platform for exploring places and sharing journeys. Designed, built and maintained end to end.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+      </p>
+      <a href="https://goroamwith.com"><img src="https://img.shields.io/badge/Visit%20Site-ED8B00?style=for-the-badge" alt="Visit site"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JosephThomass/pi-rec">PI-REC</a></h3>
+      <p>A web scraping and indexing system, developed as my B.Tech final-year project and presented as a research paper.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+      </p>
+      <a href="https://github.com/JosephThomass/pi-rec"><img src="https://img.shields.io/badge/View%20Repository-1F2A44?style=for-the-badge&logo=github" alt="View repository"/></a>
+    </td>
+  </tr>
+</table>
 
-<a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<br/>
 
-<br/><br/>
+## GitHub Activity
 
-<i>"Clean APIs. Reliable integrations. Code that's built to last."</i>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JosephThomass&show_icons=true&hide_border=true&bg_color=0D1117&title_color=ED8B00&icon_color=ED8B00&text_color=C9D1D9&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosephThomass&layout=compact&hide_border=true&bg_color=0D1117&title_color=ED8B00&text_color=C9D1D9&langs_count=6" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=JosephThomass&hide_border=true&background=0D1117&ring=ED8B00&fire=ED8B00&currStreakLabel=ED8B00&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Contribution streak"/>
+</p>
 
-</div>
+<br/>
+
+## Get in Touch
+
+<p align="center">
+  I'm open to <b>Java and backend engineering roles</b>, and always happy to talk about APIs, integration architecture or interesting backend problems.
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,50:1F2A44,100:0D1117&height=110&section=footer" alt="" width="100%"/>
+</p>
