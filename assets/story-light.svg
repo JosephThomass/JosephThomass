@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="712" viewBox="0 0 900 712">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  .fg { fill: #1F2328; } .muted { fill: #656D76; } .acc { fill: #F97316; }
+  .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  
+</style>
+<line x1="150" y1="38" x2="150" y2="598" stroke="#D0D7DE" stroke-width="1.5"/><g class="rise" style="animation-delay:0.10s">
+  <text x="0" y="43" class="mono muted" font-size="12.5" letter-spacing="1">2018 — 2022</text>
+  <circle cx="150" cy="38" r="5" fill="#1F2328"/>
+  <text x="184" y="43" class="mono acc" font-size="11" letter-spacing="2.5">CHAPTER 01</text>
+  <text x="184" y="66" class="fg" font-size="21" font-weight="600" letter-spacing="-0.4">Learning to think in systems</text>
+  <text x="184" y="86" class="muted" font-size="14.5">B.Tech in Computer Science, St. Joseph's College of Engineering and</text><text x="184" y="107" class="muted" font-size="14.5">Technology, Palai. Final-year project presented as a research paper.</text>
+</g><g class="rise" style="animation-delay:0.25s">
+  <text x="0" y="155" class="mono muted" font-size="12.5" letter-spacing="1">2022</text>
+  <circle cx="150" cy="150" r="5" fill="#1F2328"/>
+  <text x="184" y="155" class="mono acc" font-size="11" letter-spacing="2.5">CHAPTER 02</text>
+  <text x="184" y="178" class="fg" font-size="21" font-weight="600" letter-spacing="-0.4">Seeing how large organizations run</text>
+  <text x="184" y="198" class="muted" font-size="14.5">Started in backend HR operations support for a global enterprise,</text><text x="184" y="219" class="muted" font-size="14.5">working daily inside Salesforce and large-scale ticketing workflows.</text>
+</g><g class="rise" style="animation-delay:0.40s">
+  <text x="0" y="267" class="mono muted" font-size="12.5" letter-spacing="1">2023</text>
+  <circle cx="150" cy="262" r="5" fill="#1F2328"/>
+  <text x="184" y="267" class="mono acc" font-size="11" letter-spacing="2.5">CHAPTER 03</text>
+  <text x="184" y="290" class="fg" font-size="21" font-weight="600" letter-spacing="-0.4">Becoming a backend engineer</text>
+  <text x="184" y="310" class="muted" font-size="14.5">Moved into software engineering, building server-side applications</text><text x="184" y="331" class="muted" font-size="14.5">and APIs with Java and Spring Boot.</text>
+</g><g class="rise" style="animation-delay:0.55s">
+  <text x="0" y="379" class="mono muted" font-size="12.5" letter-spacing="1">2023 — NOW</text>
+  <circle cx="150" cy="374" r="5" fill="#1F2328"/>
+  <text x="184" y="379" class="mono acc" font-size="11" letter-spacing="2.5">CHAPTER 04</text>
+  <text x="184" y="402" class="fg" font-size="21" font-weight="600" letter-spacing="-0.4">Modernizing healthcare integrations</text>
+  <text x="184" y="422" class="muted" font-size="14.5">Migrating IBM IIB / ACE message flows into Spring Boot microservices</text><text x="184" y="443" class="muted" font-size="14.5">and REST APIs, deployed on on-premise servers and VMs.</text>
+</g><g class="rise" style="animation-delay:0.70s">
+  <text x="0" y="491" class="mono acc" font-size="12.5" letter-spacing="1">NOW</text>
+  <circle cx="150" cy="486" r="6" fill="#F97316"/><circle cx="150" cy="486" r="6" fill="none" stroke="#F97316" stroke-width="1.5"><animate attributeName="r" values="6;14" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="184" y="491" class="mono acc" font-size="11" letter-spacing="2.5">CHAPTER 05</text>
+  <text x="184" y="514" class="fg" font-size="21" font-weight="600" letter-spacing="-0.4">Building a product of my own</text>
+  <text x="184" y="534" class="muted" font-size="14.5">Designing and shipping GoRoamWith, a travel discovery and social</text><text x="184" y="555" class="muted" font-size="14.5">platform. Exploring AI-assisted engineering with Claude and MCP.</text>
+</g><g class="rise" style="animation-delay:0.85s">
+  <text x="0" y="603" class="mono muted" font-size="12.5" letter-spacing="1">NEXT</text>
+  <circle cx="150" cy="598" r="5.5" fill="none" stroke="#656D76" stroke-width="1.5" stroke-dasharray="2.5 2.5"/>
+  <text x="184" y="603" class="mono acc" font-size="11" letter-spacing="2.5">CHAPTER 06</text>
+  <text x="184" y="626" class="fg" font-size="21" font-weight="600" letter-spacing="-0.4">Going cloud-native</text>
+  <text x="184" y="646" class="muted" font-size="14.5">Deepening Kubernetes, Spring Cloud and observability to build</text><text x="184" y="667" class="muted" font-size="14.5">services that scale and recover on their own.</text>
+</g>
+</svg>
