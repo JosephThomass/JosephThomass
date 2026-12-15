@@ -198,7 +198,8 @@ def render(data, t, updated):
                  f'<rect class="bar" x="110" y="{y-9}" width="{max(0.01, 260*pct/100):.1f}" height="6" rx="3" fill="{ACCENT}"/>'
                  f'<text x="{110+260+12}" y="{y}" class="mono muted" font-size="11.5">{pct}%</text>')
 
-    repos = [r for r in data["commitContributionsByRepository"] if not r["repository"]["isPrivate"]][:3]
+    repos = [r for r in data["commitContributionsByRepository"]
+             if not r["repository"]["isPrivate"] and r["repository"]["name"].lower() != LOGIN.lower()][:3]
     rx = 470
     p.append(f'<text x="{rx}" y="{by+34}" class="mono muted" font-size="11" letter-spacing="2">MOST ACTIVE IN</text>')
     top = max([r["contributions"]["totalCount"] for r in repos] or [1])
