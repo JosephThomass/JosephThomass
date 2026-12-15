@@ -106,64 +106,25 @@ A travel discovery and social platform: find places worth the journey, read stor
 ## Certifications
 
 <table>
-  <tr>
-    <td width="30%" valign="top">
-      <img src="https://img.shields.io/badge/Anthropic-1F2328?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic"/><br/>
-      <sub>8 certifications · 2026</sub>
-    </td>
-    <td valign="top">
-      Claude Code in Action <sub>&nbsp;Jul 2026</sub><br/>
-      Introduction to Subagents <sub>&nbsp;May 2026</sub><br/>
-      Introduction to Model Context Protocol (MCP) <sub>&nbsp;May 2026</sub><br/>
-      Introduction to Agent Skills <sub>&nbsp;May 2026</sub><br/>
-      Claude Code 101 <sub>&nbsp;May 2026</sub><br/>
-      AI Fluency: Framework &amp; Foundations <sub>&nbsp;May 2026</sub><br/>
-      Introduction to Claude Cowork <sub>&nbsp;Apr 2026</sub><br/>
-      Claude 101 <sub>&nbsp;Apr 2026</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Google-1F2328?style=flat-square&logo=google&logoColor=white" alt="Google"/><br/>
-      <sub>1 certification · 2025</sub>
-    </td>
-    <td valign="top">
-      Prompt Design in Vertex AI Skill Badge <sub>&nbsp;Jun 2025</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Meta-1F2328?style=flat-square&logo=meta&logoColor=white" alt="Meta"/><br/>
-      <sub>1 certification · 2023</sub>
-    </td>
-    <td valign="top">
-      Version Control <sub>&nbsp;Jan 2023</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/IBM%20Skills%20Network-1F2328?style=flat-square&logo=ibm&logoColor=white" alt="IBM Skills Network"/><br/>
-      <sub>1 certification · 2023</sub>
-    </td>
-    <td valign="top">
-      Developing Applications with SQL, Databases, and Django <sub>&nbsp;Jan 2023</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Google%20Cloud-1F2328?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud"/><br/>
-      <sub>7 certifications · 2021</sub>
-    </td>
-    <td valign="top">
-      Architecting with Google Compute Engine Specialization <sub>&nbsp;Jun 2021</sub><br/>
-      Reliable Google Cloud Infrastructure: Design and Process <sub>&nbsp;Jun 2021</sub><br/>
-      Elastic Google Cloud Infrastructure: Scaling and Automation <sub>&nbsp;Jun 2021</sub><br/>
-      Essential Google Cloud Infrastructure: Core Services <sub>&nbsp;Jun 2021</sub><br/>
-      Essential Google Cloud Infrastructure: Foundation <sub>&nbsp;Jun 2021</sub><br/>
-      Google Cloud Fundamentals: Core Infrastructure <sub>&nbsp;May 2021</sub><br/>
-      Google Cloud Essentials <sub>&nbsp;May 2021</sub>
-    </td>
-  </tr>
+  <tr><th align="left">Issuer</th><th align="left">Certification</th><th align="left">Issued</th></tr>
+  <tr><td rowspan="8" valign="top" width="180"><img src="https://img.shields.io/badge/Anthropic-1F2328?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic"/><br/><sub>8 certifications</sub></td><td>Claude Code in Action</td><td nowrap><sub>Jul 2026</sub></td></tr>
+  <tr><td>Introduction to Subagents</td><td nowrap><sub>May 2026</sub></td></tr>
+  <tr><td>Introduction to Model Context Protocol (MCP)</td><td nowrap><sub>May 2026</sub></td></tr>
+  <tr><td>Introduction to Agent Skills</td><td nowrap><sub>May 2026</sub></td></tr>
+  <tr><td>Claude Code 101</td><td nowrap><sub>May 2026</sub></td></tr>
+  <tr><td>AI Fluency: Framework &amp; Foundations</td><td nowrap><sub>May 2026</sub></td></tr>
+  <tr><td>Introduction to Claude Cowork</td><td nowrap><sub>Apr 2026</sub></td></tr>
+  <tr><td>Claude 101</td><td nowrap><sub>Apr 2026</sub></td></tr>
+  <tr><td rowspan="1" valign="top" width="180"><img src="https://img.shields.io/badge/Google-1F2328?style=flat-square&logo=google&logoColor=white" alt="Google"/><br/><sub>1 certification</sub></td><td>Prompt Design in Vertex AI Skill Badge</td><td nowrap><sub>Jun 2025</sub></td></tr>
+  <tr><td rowspan="1" valign="top" width="180"><img src="https://img.shields.io/badge/Meta-1F2328?style=flat-square&logo=meta&logoColor=white" alt="Meta"/><br/><sub>1 certification</sub></td><td>Version Control</td><td nowrap><sub>Jan 2023</sub></td></tr>
+  <tr><td rowspan="1" valign="top" width="180"><img src="https://img.shields.io/badge/IBM%20Skills%20Network-1F2328?style=flat-square&logo=ibm&logoColor=white" alt="IBM Skills Network"/><br/><sub>1 certification</sub></td><td>Developing Applications with SQL, Databases, and Django</td><td nowrap><sub>Jan 2023</sub></td></tr>
+  <tr><td rowspan="7" valign="top" width="180"><img src="https://img.shields.io/badge/Google%20Cloud-1F2328?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud"/><br/><sub>7 certifications</sub></td><td>Architecting with Google Compute Engine Specialization</td><td nowrap><sub>Jun 2021</sub></td></tr>
+  <tr><td>Reliable Google Cloud Infrastructure: Design and Process</td><td nowrap><sub>Jun 2021</sub></td></tr>
+  <tr><td>Elastic Google Cloud Infrastructure: Scaling and Automation</td><td nowrap><sub>Jun 2021</sub></td></tr>
+  <tr><td>Essential Google Cloud Infrastructure: Core Services</td><td nowrap><sub>Jun 2021</sub></td></tr>
+  <tr><td>Essential Google Cloud Infrastructure: Foundation</td><td nowrap><sub>Jun 2021</sub></td></tr>
+  <tr><td>Google Cloud Fundamentals: Core Infrastructure</td><td nowrap><sub>May 2021</sub></td></tr>
+  <tr><td>Google Cloud Essentials</td><td nowrap><sub>May 2021</sub></td></tr>
 </table>
 
 <br/>
@@ -172,7 +133,6 @@ A travel discovery and social platform: find places worth the journey, read stor
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=JosephThomass&show_icons=true&hide_border=true&theme=transparent&title_color=F97316&icon_color=F97316&text_color=8B949E" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosephThomass&layout=compact&hide_border=true&theme=transparent&title_color=F97316&text_color=8B949E&langs_count=6" alt="Top languages"/>
 </p>
 
 <br/>
