@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="386" viewBox="0 0 900 386">
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
@@ -15,14 +15,23 @@
 <g class="rise" style="animation-delay:.25s">
   <text x="-3" y="130" class="fg" font-size="76" font-weight="700" letter-spacing="-2.5">Joseph Thomas<tspan class="acc">.</tspan></text>
 </g>
-<g class="rise" style="animation-delay:.5s">
-  <text x="0" y="188" class="muted" font-size="25" font-weight="400" letter-spacing="-0.3">I turn legacy integration systems into clean,</text>
-  <text x="0" y="222" class="fg" font-size="25" font-weight="500" letter-spacing="-0.3">modern services that just work.</text>
+<g class="rise" style="animation-delay:0.50s">
+  <text x="0" y="186" class="acc mono" font-size="16">→</text>
+  <text x="28" y="186" xml:space="preserve" font-size="19.5" letter-spacing="-0.2"><tspan class="fg" font-weight="600">Migrated</tspan><tspan class="muted"> IBM IIB / ACE integration flows to Spring Boot microservices for healthcare</tspan></text>
+</g><g class="rise" style="animation-delay:0.68s">
+  <text x="0" y="222" class="acc mono" font-size="16">→</text>
+  <text x="28" y="222" xml:space="preserve" font-size="19.5" letter-spacing="-0.2"><tspan class="fg" font-weight="600">Designed</tspan><tspan class="muted"> and built REST APIs running on on-premise servers and VMs</tspan></text>
+</g><g class="rise" style="animation-delay:0.86s">
+  <text x="0" y="258" class="acc mono" font-size="16">→</text>
+  <text x="28" y="258" xml:space="preserve" font-size="19.5" letter-spacing="-0.2"><tspan class="fg" font-weight="600">Launched</tspan><tspan class="muted"> GoRoamWith, a live travel discovery and social platform</tspan></text>
+</g><g class="rise" style="animation-delay:1.04s">
+  <text x="0" y="294" class="acc mono" font-size="16">→</text>
+  <text x="28" y="294" xml:space="preserve" font-size="19.5" letter-spacing="-0.2"><tspan class="fg" font-weight="600">Earned</tspan><tspan class="muted"> 18 certifications across Anthropic, Google Cloud, Google, Meta and IBM</tspan></text>
 </g>
-<g class="rise" style="animation-delay:.75s">
-  <line x1="0" y1="276" x2="900" y2="276" stroke="#D0D7DE" stroke-width="1"/>
-  <text x="0" y="306" class="mono muted" font-size="12.5" letter-spacing="1.5">JAVA  /  SPRING BOOT  /  MICROSERVICES  /  REST APIs  /  ENTERPRISE INTEGRATION</text>
-  <circle cx="778" cy="302" r="4" fill="#2EA043"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
-  <text x="900" y="306" text-anchor="end" class="mono muted" font-size="12.5" letter-spacing="1.5">OPEN TO WORK</text>
+<g class="rise" style="animation-delay:1.3s">
+  <line x1="0" y1="332" x2="900" y2="332" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="0" y="362" class="mono muted" font-size="12.5" letter-spacing="1.5">JAVA  /  SPRING BOOT  /  MICROSERVICES  /  REST APIs  /  ENTERPRISE INTEGRATION</text>
+  <circle cx="774" cy="358" r="4" fill="#2EA043"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="896" y="362" text-anchor="end" class="mono muted" font-size="12.5" letter-spacing="1.5">OPEN TO WORK</text>
 </g>
 </svg>

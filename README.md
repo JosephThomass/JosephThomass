@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Joseph Thomas, Java Backend Developer. I turn legacy integration systems into clean, modern services that just work." width="100%">
+  <img src="assets/hero-light.svg" alt="Joseph Thomas, Java Backend Developer. Migrated IBM IIB / ACE integration flows to Spring Boot microservices for healthcare. Designed and built REST APIs running on on-premise servers and VMs. Launched GoRoamWith, a live travel discovery and social platform. Earned 18 certifications across Anthropic, Google Cloud, Google, Meta and IBM." width="100%">
 </picture>
 
 <p>
