@@ -12,6 +12,13 @@
 <br/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="GitHub contributions in the last 12 months, with streaks, activity mix and most active repositories. Updated daily." width="100%">
+</picture>
+
+<br/><br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <img src="assets/numbers-light.svg" alt="3+ years building backend systems, 18 professional certifications, 157 public repositories, 1 product live in production" width="100%">
 </picture>
@@ -126,14 +133,6 @@ A travel discovery and social platform: find places worth the journey, read stor
   <tr><td>Google Cloud Fundamentals: Core Infrastructure</td><td nowrap><sub>May 2021</sub></td></tr>
   <tr><td>Google Cloud Essentials</td><td nowrap><sub>May 2021</sub></td></tr>
 </table>
-
-<br/>
-
-## GitHub Activity
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=JosephThomass&show_icons=true&hide_border=true&theme=transparent&title_color=F97316&icon_color=F97316&text_color=8B949E" alt="GitHub stats"/>
-</p>
 
 <br/>
 
