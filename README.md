@@ -82,10 +82,10 @@ Outside of work, I'm building **[GoRoamWith](https://goroamwith.com)**, a travel
 
 <p align="center">
   <a href="https://goroamwith.com">
-    <img src="assets/goroamwith-home.jpg" alt="GoRoamWith home screen" width="100%"/>
+    <img src="assets/goroamwith-slideshow.gif" alt="GoRoamWith walkthrough: home, explore, destination and trip planner" width="100%"/>
   </a>
   <br/>
-  <sub><b>GoRoamWith</b>: home screen of goroamwith.com</sub>
+  <sub><b>GoRoamWith</b>: home · explore · destination guide · trip planner</sub>
 </p>
 
 <table>
