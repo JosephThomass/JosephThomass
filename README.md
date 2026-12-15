@@ -1,20 +1,22 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F2A44,100:ED8B00&height=220&section=header&text=Joseph%20Thomas&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Enterprise%20Integration&descSize=18&descAlignY=60&animation=fadeIn" alt="Joseph Thomas" width="100%"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Joseph Thomas, Java Backend Developer. I turn legacy integration systems into clean, modern services that just work." width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=900&color=ED8B00&center=true&vCenter=true&width=620&lines=Designing+reliable+REST+APIs+and+microservices;Modernizing+legacy+integration+platforms;Building+backend+systems+that+scale" alt="Typing intro"/>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://goroamwith.com"><img src="https://img.shields.io/badge/GoRoamWith-1F2A44?style=flat-square&logo=googlechrome&logoColor=white" alt="GoRoamWith"/></a>
-  <img src="https://img.shields.io/badge/Location-Kochi%2C%20India-1F2A44?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA043?style=flat-square" alt="Open to opportunities"/>
+<p>
+  <a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/LinkedIn-1F2328?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://goroamwith.com"><img src="https://img.shields.io/badge/goroamwith.com-1F2328?style=flat-square&logo=googlechrome&logoColor=white" alt="GoRoamWith"/></a>
+  <img src="https://komarev.com/ghpvc/?username=JosephThomass&style=flat-square&color=1F2328&label=Profile%20views" alt="Profile views"/>
 </p>
 
 <br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
+  <img src="assets/numbers-light.svg" alt="3+ years building backend systems, 18 professional certifications, 157 public repositories, 1 product live in production" width="100%">
+</picture>
+
+<br/><br/>
 
 ## About
 
@@ -26,39 +28,21 @@ Outside of work, I'm building **[GoRoamWith](https://goroamwith.com)**, a travel
 
 <br/>
 
-## Core Expertise
+## The Story So Far
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>Backend Engineering</h4>
-      <sub>
-      • Java &amp; Spring Boot services<br/>
-      • RESTful API design<br/>
-      • Microservice architecture<br/>
-      • Data access with SQL
-      </sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Integration &amp; Modernization</h4>
-      <sub>
-      • IBM IIB / ACE flow migration<br/>
-      • Message transformation &amp; routing<br/>
-      • Legacy-to-microservice redesign<br/>
-      • Healthcare system integrations
-      </sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Delivery</h4>
-      <sub>
-      • On-premise server &amp; VM deployment<br/>
-      • Build &amp; dependency management<br/>
-      • API testing &amp; debugging<br/>
-      • Version control workflows
-      </sub>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/story-dark.svg">
+  <img src="assets/story-light.svg" alt="Chapter 1, 2018 to 2022: B.Tech in Computer Science. Chapter 2, 2022: backend HR operations support for a global enterprise. Chapter 3, 2023: became a backend engineer with Java and Spring Boot. Chapter 4, 2023 to now: modernizing healthcare integrations from IBM IIB / ACE to Spring Boot microservices. Chapter 5, now: building GoRoamWith and exploring AI-assisted engineering. Chapter 6, next: going cloud-native with Kubernetes, Spring Cloud and observability." width="100%">
+</picture>
+
+<br/>
+
+## What I Bring
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pillars-dark.svg">
+  <img src="assets/pillars-light.svg" alt="01 Backend that lasts. 02 Modernization. 03 End-to-end ownership." width="100%">
+</picture>
 
 <br/>
 
@@ -80,33 +64,104 @@ Outside of work, I'm building **[GoRoamWith](https://goroamwith.com)**, a travel
 
 ## Featured Work
 
-<p align="center">
-  <a href="https://goroamwith.com">
-    <img src="assets/goroamwith-slideshow.gif" alt="GoRoamWith walkthrough: home, explore, destination and trip planner" width="100%"/>
-  </a>
-  <br/>
-  <sub><b>GoRoamWith</b>: home · explore · destination guide · trip planner</sub>
-</p>
+### GoRoamWith
+
+A travel discovery and social platform: find places worth the journey, read stories from people who've been, and plan trips day by day. Designed, built and shipped by me.
+
+<a href="https://goroamwith.com">
+  <img src="assets/goroamwith-slideshow.gif" alt="GoRoamWith walkthrough: home, explore, destination guide and trip planner" width="100%"/>
+</a>
+
+<sub>Next.js &nbsp;·&nbsp; Vercel &nbsp;·&nbsp; <a href="https://goroamwith.com">goroamwith.com →</a></sub>
+
+<br/><br/>
+
+## Achievements
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://goroamwith.com">GoRoamWith</a></h3>
-      <p>A travel discovery and social platform for exploring places and sharing journeys. Designed, built and maintained end to end.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-      </p>
-      <a href="https://goroamwith.com"><img src="https://img.shields.io/badge/Visit%20Site-ED8B00?style=for-the-badge" alt="Visit site"/></a>
+      <b>Production modernization</b><br/>
+      <sub>Migrated IBM IIB / ACE integration flows to Spring Boot microservices and REST APIs for a live healthcare platform.</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/JosephThomass/pi-rec">PI-REC</a></h3>
-      <p>A web scraping and indexing system, developed as my B.Tech final-year project and presented as a research paper.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-      </p>
-      <a href="https://github.com/JosephThomass/pi-rec"><img src="https://img.shields.io/badge/View%20Repository-1F2A44?style=for-the-badge&logo=github" alt="View repository"/></a>
+      <b>Shipped my own product</b><br/>
+      <sub>Designed, built and launched GoRoamWith, now live with 14 destinations across 10 trip styles.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>18 professional certifications</b><br/>
+      <sub>From Google Cloud infrastructure (2021) to agentic AI with Claude and MCP (2026), across five issuers.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Research paper</b><br/>
+      <sub>Final-year B.Tech project on web scraping and indexing, presented as a research paper.</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## Certifications
+
+<table>
+  <tr>
+    <td width="30%" valign="top">
+      <img src="https://img.shields.io/badge/Anthropic-1F2328?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic"/><br/>
+      <sub>8 certifications · 2026</sub>
+    </td>
+    <td valign="top">
+      Claude Code in Action <sub>&nbsp;Jul 2026</sub><br/>
+      Introduction to Subagents <sub>&nbsp;May 2026</sub><br/>
+      Introduction to Model Context Protocol (MCP) <sub>&nbsp;May 2026</sub><br/>
+      Introduction to Agent Skills <sub>&nbsp;May 2026</sub><br/>
+      Claude Code 101 <sub>&nbsp;May 2026</sub><br/>
+      AI Fluency: Framework &amp; Foundations <sub>&nbsp;May 2026</sub><br/>
+      Introduction to Claude Cowork <sub>&nbsp;Apr 2026</sub><br/>
+      Claude 101 <sub>&nbsp;Apr 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Google-1F2328?style=flat-square&logo=google&logoColor=white" alt="Google"/><br/>
+      <sub>1 certification · 2025</sub>
+    </td>
+    <td valign="top">
+      Prompt Design in Vertex AI Skill Badge <sub>&nbsp;Jun 2025</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Meta-1F2328?style=flat-square&logo=meta&logoColor=white" alt="Meta"/><br/>
+      <sub>1 certification · 2023</sub>
+    </td>
+    <td valign="top">
+      Version Control <sub>&nbsp;Jan 2023</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/IBM%20Skills%20Network-1F2328?style=flat-square&logo=ibm&logoColor=white" alt="IBM Skills Network"/><br/>
+      <sub>1 certification · 2023</sub>
+    </td>
+    <td valign="top">
+      Developing Applications with SQL, Databases, and Django <sub>&nbsp;Jan 2023</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Google%20Cloud-1F2328?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud"/><br/>
+      <sub>7 certifications · 2021</sub>
+    </td>
+    <td valign="top">
+      Architecting with Google Compute Engine Specialization <sub>&nbsp;Jun 2021</sub><br/>
+      Reliable Google Cloud Infrastructure: Design and Process <sub>&nbsp;Jun 2021</sub><br/>
+      Elastic Google Cloud Infrastructure: Scaling and Automation <sub>&nbsp;Jun 2021</sub><br/>
+      Essential Google Cloud Infrastructure: Core Services <sub>&nbsp;Jun 2021</sub><br/>
+      Essential Google Cloud Infrastructure: Foundation <sub>&nbsp;Jun 2021</sub><br/>
+      Google Cloud Fundamentals: Core Infrastructure <sub>&nbsp;May 2021</sub><br/>
+      Google Cloud Essentials <sub>&nbsp;May 2021</sub>
     </td>
   </tr>
 </table>
@@ -116,24 +171,18 @@ Outside of work, I'm building **[GoRoamWith](https://goroamwith.com)**, a travel
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JosephThomass&show_icons=true&hide_border=true&bg_color=0D1117&title_color=ED8B00&icon_color=ED8B00&text_color=C9D1D9" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosephThomass&layout=compact&hide_border=true&bg_color=0D1117&title_color=ED8B00&text_color=C9D1D9&langs_count=6" alt="Top languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JosephThomass&hide_border=true&background=0D1117&ring=ED8B00&fire=ED8B00&currStreakLabel=ED8B00&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Contribution streak"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=JosephThomass&show_icons=true&hide_border=true&theme=transparent&title_color=F97316&icon_color=F97316&text_color=8B949E" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosephThomass&layout=compact&hide_border=true&theme=transparent&title_color=F97316&text_color=8B949E&langs_count=6" alt="Top languages"/>
 </p>
 
 <br/>
 
-## Get in Touch
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
 
 <p align="center">
-  I'm open to <b>Java and backend engineering roles</b>, and always happy to talk about APIs, integration architecture or interesting backend problems.
-  <br/><br/>
-  <a href="https://www.linkedin.com/in/josephthomas88/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,50:1F2A44,100:0D1117&height=110&section=footer" alt="" width="100%"/>
+  <b>Let's build something reliable.</b><br/>
+  <sub>Open to Java and backend engineering roles. The best way to reach me is on <a href="https://www.linkedin.com/in/josephthomas88/">LinkedIn</a>.</sub>
 </p>
